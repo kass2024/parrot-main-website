@@ -1,0 +1,148 @@
+/* Apply styles to the body element */
+body {
+    background-color: #f0f0f0; /* Light gray background */
+    font-family: Arial, sans-serif; /* Choose a readable font */
+    font-size: 16px; /* Increase the base font size for better readability */
+    line-height: 1.5; /* Increase line height for better spacing */
+}
+
+/* Apply styles to the main content container */
+.content {
+    text-align: center;
+    display: flex;
+    /* align-items: center ; */
+    justify-content: center;
+    background-color: #fff; /* White background */
+    width: 80%; /* Slightly wider container */
+    margin: 0 auto; /* Center the container horizontally */
+    padding: 5em; /* Add some spacing around the content */
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); /* Add a subtle shadow */
+    border-radius: 5px; /* Round the corners */
+}
+
+/* Apply styles to the sub-content section */
+.sub-content {
+    margin-top: 20px; /* Add space at the top */
+}
+.sub-content .paragraph h2 b{
+    font-weight: 600;
+}
+/* Apply styles to links (anchors) */
+a {
+    color: #036e9d; /* Dark blue color for links */
+    font-weight: bold;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    text-decoration: none; /* Remove underlines from links */
+}
+
+a:hover {
+    text-decoration: underline; /* Underline links on hover */
+}
+
+/* Apply styles to tables */
+table tr:nth-child(1) td,
+table tr:nth-child(2) td{
+    text-align: center;
+}
+table {
+    border-collapse: collapse; /* Collapse table borders */
+    width: 90%; /* Make the table width 100% of its container */
+    margin: 2em 0 2em 3em; /* Add space above the table */
+}
+
+table, th, td {
+    border: 1px solid #ddd; /* Light gray border for table and cells */
+}
+
+th, td {
+    padding: 1.2em; /* Increase padding inside table cells for better spacing */
+    text-align: justify; /* Justify text inside table cells */
+}
+
+th {
+    background-color: #f2f2f2; /* Light gray background for table header */
+}
+p b{
+    font-weight: 600;
+    font-size: 1.3em;
+    color: #003349;
+}
+/* Apply styles to the bold section */
+.bold {
+    background: #014663;
+    color: #fff;
+    width: 90%;
+    margin: 0 auto;
+    text-align: center;
+    margin-top: 20px; /* Add space at the top */
+    padding: .1em; /* Increase padding inside the bold section for better spacing */
+    border-radius: 5px;
+}
+.bold:hover{
+    background: #1a5b78;
+}
+.other-word{
+    margin: 2em 2em 2em 3em;
+    padding: 2em 2em 2em 1em;
+    text-align: justify;
+}
+.other-word .first-list h1{
+    margin-bottom: 1em;
+    text-decoration: underline;
+}
+.other-word .first-list li{
+    font-size: 1.2em;
+    margin-bottom: 1em;
+}
+.other-word .first-list li p{
+    margin: 0;
+}
+.other-word .fistcontent p{
+    font-size: 1.2em;
+    margin: 2em 0;
+}
+.other-word .requiment-list h3{
+    text-align: justify;
+    color: #003349;
+    text-decoration: underline;
+    font-size: 1.3em;
+}
+.other-word .requiment-list ul{
+    font-size: 1.1em;
+}
+.other-word .requiment-list ul li{
+    margin: 0;
+}
+.other-word .requiment-list ul li p b{
+    color: #000;
+}
+/* .other-word .document-list{
+    margin-left: 4em;
+} */
+.other-word .document-list h2{
+    color: #003349;
+    text-decoration: underline;
+}
+.other-word .document-list ul{
+    font-size: 1.2em;
+}
+.ending-text{
+    font-size: 1.1em;
+    text-align: center;
+}
+/* Apply styles to the list items */
+ul {
+    margin: 1em 0 1em -0;
+    list-style-type: disc; /* Use bullets for list items */
+     /* Add space to the left of the list */
+}
+
+/* Media query for smaller screens */
+@media (max-width: 945px) {
+    .content {
+        width: 95%; /* Slightly narrower container on smaller screens */
+    }
+    .sub-content {
+        width: 100%; /* Make sub-content full width */
+    }
+}

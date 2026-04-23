@@ -1,0 +1,172 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #000000;
+
+  /* Brand palette (requested) */
+  --brand-primary: #000000; /* BLACK */
+  --brand-secondary: #49772a; /* GREEN */
+  --brand-accent: #dd0000; /* RED */
+  --brand-bg: #ffffff; /* WHITE */
+  --brand-text: #000000;
+  --brand-muted: color-mix(in oklab, #000000 55%, white);
+
+  --surface-base: #ffffff;
+  --surface-elevated: #ffffff;
+  --border-subtle: color-mix(in oklab, #000000 10%, transparent);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-brand-primary: var(--brand-primary);
+  --color-brand-secondary: var(--brand-secondary);
+  --color-brand-accent: var(--brand-accent);
+  --color-brand-bg: var(--brand-bg);
+  --color-brand-text: var(--brand-text);
+  --color-brand-muted: var(--brand-muted);
+  --font-sans: var(--font-body);
+}
+
+body {
+  background: var(--surface-base);
+  color: var(--foreground);
+}
+
+.font-display {
+  font-family: var(--font-display), ui-sans-serif, system-ui, -apple-system,
+    "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", "Liberation Sans",
+    sans-serif;
+}
+
+.font-body {
+  font-family: var(--font-body), ui-sans-serif, system-ui, -apple-system,
+    "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", "Liberation Sans",
+    sans-serif;
+}
+
+::selection {
+  background: color-mix(in oklab, var(--brand-accent) 22%, white);
+}
+
+.input-admin {
+  width: 100%;
+  border-radius: 0.75rem;
+  border: 1px solid rgb(255 255 255 / 0.18);
+  background: rgb(255 255 255 / 0.08);
+  padding: 0.625rem 1rem;
+  font-size: 0.875rem;
+  line-height: 1.5;
+  color: rgb(255 255 255 / 0.92);
+  outline: none;
+}
+
+.input-admin::placeholder {
+  color: rgb(255 255 255 / 0.4);
+}
+
+.input-admin:focus {
+  border-color: color-mix(in oklab, var(--brand-accent) 60%, white);
+  box-shadow: 0 0 0 2px color-mix(in oklab, var(--brand-accent) 35%, transparent);
+}
+
+.bg-grid-fade {
+  background-image:
+    linear-gradient(
+      to bottom,
+      color-mix(in oklab, var(--surface-base) 84%, transparent),
+      var(--surface-base)
+    ),
+    linear-gradient(color-mix(in oklab, #000000 6%, transparent) 1px, transparent 1px),
+    linear-gradient(
+      90deg,
+      color-mix(in oklab, #000000 6%, transparent) 1px,
+      transparent 1px
+    );
+  background-size:
+    auto,
+    48px 48px,
+    48px 48px;
+}
+
+@keyframes parrotMarquee {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.marquee-track {
+  display: flex;
+  width: max-content;
+  animation: parrotMarquee 28s linear infinite;
+}
+.marquee:hover .marquee-track {
+  animation-play-state: paused;
+}
+
+/* --- CI4 migrated content typography --- */
+.ci4-prose {
+  color: color-mix(in oklab, #000000 78%, white);
+}
+.ci4-prose h1,
+.ci4-prose h2,
+.ci4-prose h3,
+.ci4-prose h4 {
+  color: #000000;
+  font-weight: 900;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+  margin: 1.1em 0 0.5em;
+}
+.ci4-prose p {
+  margin: 0.75em 0;
+  line-height: 1.75;
+}
+.ci4-prose a {
+  color: var(--brand-accent);
+  font-weight: 700;
+  text-decoration: none;
+}
+.ci4-prose a:hover {
+  text-decoration: underline;
+}
+.ci4-prose ul,
+.ci4-prose ol {
+  margin: 0.75em 0;
+  padding-left: 1.25rem;
+}
+.ci4-prose li {
+  margin: 0.35em 0;
+  line-height: 1.7;
+}
+.ci4-prose table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1rem 0;
+  overflow: hidden;
+  border-radius: 0.75rem;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+}
+.ci4-prose th,
+.ci4-prose td {
+  border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+  padding: 0.65rem 0.75rem;
+  text-align: left;
+  vertical-align: top;
+  font-size: 0.9rem;
+}
+.ci4-prose th {
+  background: rgba(0, 0, 0, 0.03);
+  font-weight: 800;
+}
+.ci4-prose img,
+.ci4-prose video {
+  max-width: 100%;
+  height: auto;
+  border-radius: 1rem;
+}
+
